@@ -1,0 +1,15 @@
+# ARA 2908 — local-first everyday garden guide: keep personal data out of git
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+coverage/
+dist/
+# Routines, harvest lists and household notes stay local
+routines*.json
+private-notes/
+*.local.md
